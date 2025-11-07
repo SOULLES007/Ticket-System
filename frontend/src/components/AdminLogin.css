@@ -1,0 +1,248 @@
+/**
+ * AdminLogin Styles
+ *
+ * Theme: Gruvbox Dark with High Contrast
+ * Purpose: Maximum visibility and accessibility for admin login
+ * Design: Clean, centered card layout with clear visual hierarchy
+ */
+
+/* Main container - full viewport height, centered */
+.admin-login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1d2021 0%, #282828 100%);
+  padding: 20px;
+}
+
+/* Login box - card style */
+.admin-login-box {
+  background: #282828;
+  border: 2px solid #504945;
+  border-radius: 12px;
+  padding: 40px;
+  max-width: 450px;
+  width: 100%;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+  animation: fadeInUp 0.4s ease-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Header section */
+.admin-login-header {
+  text-align: center;
+  margin-bottom: 30px;
+  border-bottom: 2px solid #504945;
+  padding-bottom: 20px;
+}
+
+.admin-login-header h1 {
+  font-size: 32px;
+  color: #fbf1c7; /* Gruvbox light - high contrast */
+  margin: 0 0 10px 0;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.admin-login-header p {
+  font-size: 14px;
+  color: #d5c4a1; /* Lighter gray for subtitle */
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 500;
+}
+
+/* Form styles */
+.admin-login-form {
+  margin-bottom: 25px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #fbf1c7; /* High contrast label */
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 14px 16px;
+  font-size: 16px;
+  background: #3c3836; /* Lighter background for inputs */
+  border: 2px solid #504945;
+  border-radius: 8px;
+  color: #fbf1c7; /* High contrast text */
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #83a598; /* Blue accent on focus */
+  background: #504945;
+  box-shadow: 0 0 0 3px rgba(131, 165, 152, 0.1);
+}
+
+.form-group input::placeholder {
+  color: #928374; /* Muted gray for placeholder */
+}
+
+.form-group input:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Error message */
+.error-message {
+  background: rgba(251, 73, 52, 0.15); /* Red with transparency */
+  border: 2px solid #fb4934; /* Gruvbox red */
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-bottom: 20px;
+  color: #fb4934;
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  animation: shake 0.3s ease;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  75% { transform: translateX(5px); }
+}
+
+.error-message span {
+  font-size: 18px;
+}
+
+/* Login button */
+.login-button {
+  width: 100%;
+  padding: 14px 20px;
+  font-size: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  background: linear-gradient(135deg, #83a598 0%, #8ec07c 100%); /* Blue-green gradient */
+  color: #282828; /* Dark text on light button for contrast */
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(131, 165, 152, 0.3);
+}
+
+.login-button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(131, 165, 152, 0.4);
+  background: linear-gradient(135deg, #8ec07c 0%, #83a598 100%);
+}
+
+.login-button:active:not(:disabled) {
+  transform: translateY(0);
+  box-shadow: 0 2px 8px rgba(131, 165, 152, 0.3);
+}
+
+.login-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Footer section */
+.admin-login-footer {
+  text-align: center;
+  border-top: 2px solid #504945;
+  padding-top: 20px;
+}
+
+.admin-login-footer p {
+  font-size: 13px;
+  color: #928374; /* Muted text */
+  margin: 5px 0;
+}
+
+.admin-login-footer .credentials {
+  color: #d5c4a1; /* Lighter for emphasis */
+  font-family: 'Courier New', monospace;
+  background: #3c3836;
+  padding: 8px 12px;
+  border-radius: 6px;
+  margin: 10px 0;
+  border: 1px solid #504945;
+}
+
+.admin-login-footer .credentials strong {
+  color: #fabd2f; /* Yellow highlight for credentials */
+  font-weight: 700;
+}
+
+/* Back button */
+.back-button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  font-size: 14px;
+  background: transparent;
+  color: #83a598; /* Blue accent */
+  border: 2px solid #504945;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+.back-button:hover {
+  background: #3c3836;
+  border-color: #83a598;
+  color: #8ec07c;
+  transform: translateX(-3px);
+}
+
+/* Responsive design for mobile */
+@media (max-width: 480px) {
+  .admin-login-box {
+    padding: 30px 20px;
+  }
+
+  .admin-login-header h1 {
+    font-size: 26px;
+  }
+
+  .form-group input {
+    padding: 12px 14px;
+    font-size: 15px;
+  }
+
+  .login-button {
+    padding: 12px 18px;
+    font-size: 15px;
+  }
+}
+
+/* High contrast focus indicators for accessibility */
+*:focus-visible {
+  outline: 3px solid #fabd2f;
+  outline-offset: 2px;
+}

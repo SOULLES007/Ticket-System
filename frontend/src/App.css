@@ -1,0 +1,368 @@
+/* Gruvbox color palette */
+:root {
+  /* Dark background */
+  --gruvbox-bg0: #282828;
+  --gruvbox-bg1: #3c3836;
+  --gruvbox-bg2: #504945;
+  
+  /* Light background */
+  --gruvbox-bg0-hc: #f9f5d7;
+  --gruvbox-bg1-hc: #fbf1c7;
+  
+  /* Foreground */
+  --gruvbox-fg0: #fbf1c7;
+  --gruvbox-fg1: #ebdbb2;
+  --gruvbox-fg2: #d5c4a1;
+  
+  /* Red */
+  --gruvbox-red: #fb4934;
+  --gruvbox-red-soft: #cc241d;
+  
+  /* Green */
+  --gruvbox-green: #b8bb26;
+  --gruvbox-green-soft: #98971a;
+  
+  /* Yellow */
+  --gruvbox-yellow: #fabd2f;
+  --gruvbox-yellow-soft: #d79921;
+  
+  /* Blue */
+  --gruvbox-blue: #83a598;
+  --gruvbox-blue-soft: #458588;
+  
+  /* Purple */
+  --gruvbox-purple: #d3869b;
+  --gruvbox-purple-soft: #b16286;
+  
+  /* Aqua */
+  --gruvbox-aqua: #8ec07c;
+  --gruvbox-aqua-soft: #689d6a;
+  
+  /* Orange */
+  --gruvbox-orange: #fe8019;
+  --gruvbox-orange-soft: #d65d0e;
+  
+  /* Gray */
+  --gruvbox-gray: #928374;
+  --gruvbox-gray-soft: #a89984;
+}
+
+* { 
+  margin: 0; 
+  padding: 0; 
+  box-sizing: border-box; 
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  background-color: var(--gruvbox-bg0);
+  color: var(--gruvbox-fg1);
+  min-height: 100vh;
+  padding: 0;
+}
+
+.app {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Navigation Bar Styles */
+.navbar {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: var(--gruvbox-bg1);
+  border-radius: 8px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+}
+
+.nav-links {
+  display: flex;
+  gap: 15px;
+}
+
+.nav-btn {
+  padding: 10px 20px;
+  border: 1px solid var(--gruvbox-yellow);
+  border-radius: 6px;
+  background-color: var(--gruvbox-bg2);
+  color: var(--gruvbox-yellow);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-left: 5px;
+}
+
+.nav-btn:hover {
+  background-color: var(--gruvbox-yellow);
+  color: var(--gruvbox-bg0);
+  transform: translateY(-2px);
+}
+
+.nav-btn.active {
+  background-color: var(--gruvbox-yellow);
+  color: var(--gruvbox-bg0);
+  box-shadow: 0 0 10px var(--gruvbox-yellow-soft);
+}
+
+/* Container for the user form */
+.container {
+  width: 100%;
+  max-width: 500px;
+  background-color: var(--gruvbox-bg1);
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--gruvbox-yellow-soft);
+}
+
+.header-logo, .popup .header-logo { 
+  font-size: 2.5em; 
+  font-weight: bold; 
+  color: var(--gruvbox-yellow);
+  margin-bottom: 15px; 
+  display: flex;
+  justify-content: center;
+}
+
+.header-title, .popup .header-title { 
+  font-size: 1.5em; 
+  color: var(--gruvbox-yellow);
+  margin-bottom: 30px; 
+  font-weight: 600;
+}
+
+.form-group { 
+  margin-bottom: 25px; 
+  text-align: left; 
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label { 
+  font-size: 1em; 
+  margin-bottom: 8px; 
+  display: block; 
+  color: var(--gruvbox-yellow);
+  font-weight: 500;
+}
+
+.form-group select, .form-group input {
+  width: 100%; 
+  padding: 14px; 
+  font-size: 1em; 
+  border: 1px solid var(--gruvbox-yellow-soft);
+  border-radius: 6px; 
+  background-color: var(--gruvbox-bg2); 
+  color: var(--gruvbox-fg1);
+  transition: all 0.3s ease;
+}
+
+.form-group select:focus, .form-group input:focus {
+  outline: none;
+  border-color: var(--gruvbox-yellow);
+  box-shadow: 0 0 0 2px var(--gruvbox-yellow-soft);
+}
+
+.additional-form { 
+  display: none; 
+}
+
+.btn { 
+  width: 100%; 
+  padding: 14px; 
+  font-size: 1.1em; 
+  border: 1px solid var(--gruvbox-yellow);
+  border-radius: 6px; 
+  cursor: pointer; 
+  margin-bottom: 15px; 
+  color: var(--gruvbox-bg0);
+  background-color: var(--gruvbox-yellow);
+  transition: all 0.3s ease; 
+  font-weight: 600;
+}
+
+.btn:hover { 
+  background-color: var(--gruvbox-yellow-soft);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(251, 73, 52, 0.3);
+}
+
+.overlay {
+  display: flex;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(40, 40, 40, 0.9);
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.popup {
+  width: 100%;
+  max-width: 450px;
+  padding: 30px;
+  background-color: var(--gruvbox-bg1);
+  border-radius: 10px;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--gruvbox-yellow-soft);
+}
+
+.popup-close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  cursor: pointer;
+  font-size: 1.8em;
+  color: var(--gruvbox-yellow);
+  font-weight: bold;
+  transition: all 0.3s ease;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.popup-close:hover {
+  color: var(--gruvbox-red);
+  transform: scale(1.1);
+}
+
+#issueResults {
+  max-height: 300px;
+  overflow-y: auto;
+  text-align: left;
+  margin-top: 20px;
+  padding: 15px;
+  background-color: var(--gruvbox-bg2);
+  border-radius: 6px;
+  border: 1px solid var(--gruvbox-yellow-soft);
+  color: var(--gruvbox-fg1);
+}
+
+#issueResults p { 
+  margin: 10px 0; 
+  line-height: 1.6; 
+  color: var(--gruvbox-fg1);
+}
+
+#issueResults hr { 
+  border: 0.5px solid var(--gruvbox-yellow-soft);
+  margin: 12px 0; 
+}
+
+/* Style for the image inside the header */
+.header-logo img {
+  display: block;
+  margin: 0 auto 10px;
+  max-width: 100%;
+  height: auto;
+}
+
+/* User Tickets View */
+.user-tickets-container {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+.user-tickets-messages-section {
+  width: 100%;
+  max-width: 1200px;
+  background-color: var(--gruvbox-bg1);
+  min-height: calc(100vh - 80px);
+  padding: 30px 0;
+  border-radius: 10px;
+}
+
+/* Ensure the container doesn't override the tickets view */
+.user-tickets-container .container {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 30px;
+}
+
+/* Divider for popup */
+.divider {
+  text-align: center;
+  position: relative;
+  margin: 20px 0;
+  color: var(--gruvbox-yellow);
+  font-weight: 600;
+  font-size: 0.9em;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 42%;
+  height: 1px;
+  background: var(--gruvbox-yellow-soft);
+}
+
+.divider::before {
+  left: 0;
+}
+
+.divider::after {
+  right: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+  }
+  
+  .nav-links {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .container {
+    padding: 25px;
+    margin: 0 10px;
+  }
+  
+  .popup {
+    margin: 20px;
+    width: calc(100% - 40px);
+  }
+}
